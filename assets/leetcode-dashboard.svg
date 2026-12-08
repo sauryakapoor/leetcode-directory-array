@@ -223,7 +223,7 @@
   text-anchor="end"
   class="normal"
 >
-  #2,382,054
+  #2,383,191
 </text>
 
 <text
@@ -528,7 +528,7 @@
     text-anchor="end"
     class="muted"
   >
-    3 / 998
+    3 / 999
   </text>
 
   <rect
@@ -543,7 +543,7 @@
   <rect
     x="330"
     y="376"
-    width="1.0821643286573148"
+    width="1.0810810810810811"
     height="9"
     rx="5"
     fill="#ff375f"
@@ -702,7 +702,7 @@
         y="468"
         class="muted"
       >
-        99d
+        100d
       </text>
       <circle
         cx="58"
@@ -732,7 +732,7 @@
         y="503"
         class="muted"
       >
-        106d
+        107d
       </text>
       <circle
         cx="58"
@@ -762,7 +762,7 @@
         y="538"
         class="muted"
       >
-        116d
+        117d
       </text>
       <circle
         cx="58"
@@ -792,7 +792,7 @@
         y="573"
         class="muted"
       >
-        117d
+        118d
       </text>
       <circle
         cx="58"
@@ -822,7 +822,7 @@
         y="608"
         class="muted"
       >
-        123d
+        124d
       </text>
 
 <!-- HEATMAP -->
@@ -1525,7 +1525,7 @@
   class="muted"
 >
   Daily Challenge:
-  Minimum Number of Food Buckets …
+  Minimum Average Difference
 </text>
 
 </svg>
