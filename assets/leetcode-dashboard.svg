@@ -223,7 +223,7 @@
   text-anchor="end"
   class="normal"
 >
-  #2,389,235
+  #2,390,424
 </text>
 
 <text
@@ -528,7 +528,7 @@
     text-anchor="end"
     class="muted"
   >
-    3 / 1000
+    3 / 1001
   </text>
 
   <rect
@@ -543,7 +543,7 @@
   <rect
     x="330"
     y="376"
-    width="1.08"
+    width="1.078921078921079"
     height="9"
     rx="5"
     fill="#ff375f"
@@ -702,7 +702,7 @@
         y="468"
         class="muted"
       >
-        107d
+        108d
       </text>
       <circle
         cx="58"
@@ -732,7 +732,7 @@
         y="503"
         class="muted"
       >
-        113d
+        114d
       </text>
       <circle
         cx="58"
@@ -762,7 +762,7 @@
         y="538"
         class="muted"
       >
-        124d
+        125d
       </text>
       <circle
         cx="58"
@@ -792,7 +792,7 @@
         y="573"
         class="muted"
       >
-        125d
+        126d
       </text>
       <circle
         cx="58"
@@ -822,7 +822,7 @@
         y="608"
         class="muted"
       >
-        131d
+        132d
       </text>
 
 <!-- HEATMAP -->
@@ -1525,7 +1525,7 @@
   class="muted"
 >
   Daily Challenge:
-  Count Fertile Pyramids in a Land
+  Find All Groups of Farmland
 </text>
 
 </svg>
