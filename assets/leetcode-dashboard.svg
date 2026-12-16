@@ -223,7 +223,7 @@
   text-anchor="end"
   class="normal"
 >
-  #2,390,424
+  #2,391,422
 </text>
 
 <text
@@ -732,7 +732,7 @@
         y="503"
         class="muted"
       >
-        114d
+        115d
       </text>
       <circle
         cx="58"
@@ -1525,7 +1525,7 @@
   class="muted"
 >
   Daily Challenge:
-  Find All Groups of Farmland
+  Longest Non-Decreasing Subarray…
 </text>
 
 </svg>
