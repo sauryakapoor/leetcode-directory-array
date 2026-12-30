@@ -223,7 +223,7 @@
   text-anchor="end"
   class="normal"
 >
-  #2,403,549
+  #2,404,575
 </text>
 
 <text
@@ -528,7 +528,7 @@
     text-anchor="end"
     class="muted"
   >
-    3 / 1005
+    3 / 1006
   </text>
 
   <rect
@@ -543,7 +543,7 @@
   <rect
     x="330"
     y="376"
-    width="1.0746268656716418"
+    width="1.073558648111332"
     height="9"
     rx="5"
     fill="#ff375f"
@@ -702,7 +702,7 @@
         y="468"
         class="muted"
       >
-        121d
+        122d
       </text>
       <circle
         cx="58"
@@ -732,7 +732,7 @@
         y="503"
         class="muted"
       >
-        128d
+        129d
       </text>
       <circle
         cx="58"
@@ -762,7 +762,7 @@
         y="538"
         class="muted"
       >
-        138d
+        139d
       </text>
       <circle
         cx="58"
@@ -792,7 +792,7 @@
         y="573"
         class="muted"
       >
-        139d
+        140d
       </text>
       <circle
         cx="58"
@@ -822,7 +822,7 @@
         y="608"
         class="muted"
       >
-        145d
+        146d
       </text>
 
 <!-- HEATMAP -->
@@ -1525,7 +1525,7 @@
   class="muted"
 >
   Daily Challenge:
-  Maximum Profit from Valid Topol…
+  Kth Distinct String in an Array
 </text>
 
 </svg>
