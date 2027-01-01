@@ -187,7 +187,7 @@
   stroke-width="14"
   stroke-linecap="round"
   stroke-dasharray="427.2566008882119"
-  stroke-dashoffset="260.62652654180926"
+  stroke-dashoffset="337.5327147016874"
   transform="rotate(-90 154 230)"
 />
 
@@ -197,7 +197,7 @@
   text-anchor="middle"
   class="score"
 >
-  39
+  21
 </text>
 
 <text
@@ -223,7 +223,7 @@
   text-anchor="end"
   class="normal"
 >
-  #2,405,588
+  #2,406,321
 </text>
 
 <text
@@ -240,7 +240,7 @@
   text-anchor="end"
   class="normal"
 >
-  46
+  0
 </text>
 
 <!-- METRICS -->
@@ -322,7 +322,7 @@
     y="163"
     class="big"
   >
-    40 Days
+    0 Days
   </text>
 
   <text
@@ -330,7 +330,7 @@
     y="180"
     class="muted"
   >
-    46 active days
+    0 active days
   </text>
 
 
@@ -702,7 +702,7 @@
         y="468"
         class="muted"
       >
-        123d
+        124d
       </text>
       <circle
         cx="58"
@@ -732,7 +732,7 @@
         y="503"
         class="muted"
       >
-        130d
+        131d
       </text>
       <circle
         cx="58"
@@ -762,7 +762,7 @@
         y="538"
         class="muted"
       >
-        140d
+        141d
       </text>
       <circle
         cx="58"
@@ -792,7 +792,7 @@
         y="573"
         class="muted"
       >
-        141d
+        142d
       </text>
       <circle
         cx="58"
@@ -822,7 +822,7 @@
         y="608"
         class="muted"
       >
-        147d
+        148d
       </text>
 
 <!-- HEATMAP -->
@@ -1525,7 +1525,7 @@
   class="muted"
 >
   Daily Challenge:
-  Find Center of Star Graph
+  First Bad Version
 </text>
 
 </svg>
